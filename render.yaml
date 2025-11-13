@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: tartan-air-web
+    env: node
+    region: frankfurt
+    buildCommand: "npm install"
+    startCommand: "node server.js"
+    plan: free
+    autoDeploy: true
+    envVars:
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: ACARS_SECRET
+        value: tartan-acars-secret
+      - key: NODE_ENV
+        value: production
