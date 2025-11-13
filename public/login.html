@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tartan Air — Login</title>
+
+  <style>
+    :root {
+      --navy:#0b2340;
+      --emerald:#008f6a;
+      --bg:#f6f8fb;
+      --radius:14px;
+      font-family:Inter, ui-sans-serif, system-ui;
+    }
+    body { margin:0; background:linear-gradient(180deg,var(--bg),white); color:var(--navy); }
+    .container { max-width:1100px; margin:28px auto; padding:24px; }
+    header { display:flex; align-items:center; }
+    nav { margin-left:auto; display:flex; gap:14px; }
+    nav a { text-decoration:none; color:var(--navy); font-weight:600; }
+    nav .secondary-nav { border:1px solid #ccd4e2; padding:6px 10px; border-radius:999px; }
+    .card { max-width:450px; background:white; margin-top:24px; padding:28px; border-radius:var(--radius); box-shadow:0 6px 18px rgba(11,35,64,0.06); }
+    input { width:100%; padding:10px; margin-bottom:14px; border-radius:10px; border:1px solid #cdd7e2; }
+    button { width:100%; padding:11px; background:linear-gradient(90deg,var(--emerald),var(--navy)); border:none; border-radius:10px; color:white; font-weight:700; cursor:pointer; }
+    footer { margin-top:24px; text-align:center; color:#6f8799; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <img src="tartan-air-logo.png" width="60" height="60" style="border-radius:12px;" />
+      <h1 style="margin-left:12px;">Tartan Air</h1>
+
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="routes.html">Routes</a>
+        <a href="/signup.html" class="secondary-nav">Join Tartan Air</a>
+      </nav>
+    </header>
+
+    <div class="card">
+      <h2>Pilot login</h2>
+
+      <form action="/auth/login" method="post">
+        <input name="email" type="email" placeholder="Email address" required />
+        <input name="password" type="password" placeholder="Password" required />
+        <button type="submit">Log in</button>
+      </form>
+
+      <p style="margin-top:10px;color:#6f8799;font-size:13px;">
+        New to Tartan Air? <a href="/signup.html">Create an account</a>.
+      </p>
+    </div>
+
+    <footer>© Tartan Air — Virtual Airline.</footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tartan Air — Routes</title>
+
+  <style>
+    :root {
+      --navy:#0b2340;
+      --emerald:#008f6a;
+      --bg:#f6f8fb;
+      --radius:14px;
+      --max-width:1100px;
+      font-family:Inter, ui-sans-serif, system-ui;
+    }
+    * { box-sizing:border-box; }
+    body { margin:0; background:linear-gradient(180deg,var(--bg),white); color:var(--navy); }
+    .container { max-width:var(--max-width); margin:28px auto; padding:24px; }
+    header { display:flex; align-items:center; gap:18px; }
+    .brand { display:flex; align-items:center; gap:14px; }
+    nav { margin-left:auto; display:flex; gap:14px; }
+    nav a { text-decoration:none; color:var(--navy); font-weight:600; font-size:14px; }
+    nav .secondary-nav { border:1px solid #ccd4e2; padding:6px 10px; border-radius:999px; }
+    nav .cta-nav { padding:8px 14px; border-radius:999px; background:linear-gradient(90deg,var(--emerald),var(--navy)); color:white; }
+    .card { background:white; border-radius:var(--radius); padding:28px; box-shadow:0 6px 18px rgba(11,35,64,0.06); margin-top:24px; }
+    table { width:100%; border-collapse:collapse; margin-top:16px; }
+    th { background:var(--navy); color:white; }
+    th, td { padding:10px; border-bottom:1px solid #e2e9f0; }
+    footer { margin-top:24px; text-align:center; color:#6f8799; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <img src="tartan-air-logo.png" width="80" height="80" style="border-radius:12px;" />
+        <div>
+          <h1>Tartan Air</h1>
+          <div style="font-size:12px;color:#6f8799">Fly the Pride of Scotland</div>
+        </div>
+      </div>
+
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="routes.html" style="color:var(--emerald)">Routes</a>
+        <a href="/dashboard" class="secondary-nav">Pilot Dashboard</a>
+        <a href="/login.html" class="secondary-nav">Log in</a>
+        <a href="/signup.html" class="cta-nav">Join Tartan Air</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="card">
+        <h2>Our Routes</h2>
+        <p style="color:#6f8799;">Explore our growing network connecting Scotland worldwide.</p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Origin</th>
+              <th>Destination</th>
+              <th>ICAO</th>
+              <th>Distance (NM)</th>
+              <th>Aircraft</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Edinburgh</td><td>Leeds</td><td>EGPH → EGNM</td><td>138</td><td>A320</td></tr>
+            <tr><td>Edinburgh</td><td>London Luton</td><td>EGPH → EGGW</td><td>267</td><td>A320</td></tr>
+            <tr><td>Edinburgh</td><td>Nuuk</td><td>EGPH → BGGH</td><td>1487</td><td>A320, A21N</td></tr>
+            <tr><td>Edinburgh</td><td>Palma</td><td>EGPH → LEPA</td><td>1014</td><td>A320</td></tr>
+            <tr><td>Glasgow</td><td>Frankfurt</td><td>EGPF → EDDF</td><td>585</td><td>A320, A21N</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </main>
+
+    <footer>
+      © Tartan Air — Virtual Airline.
+    </footer>
+  </div>
+</body>
+</html>

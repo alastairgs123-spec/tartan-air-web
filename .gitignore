@@ -1,0 +1,4 @@
+node_modules/
+tartan_air.db
+.env
+*.log
